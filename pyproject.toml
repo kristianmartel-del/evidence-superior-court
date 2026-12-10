@@ -1,0 +1,9 @@
+[project]
+name = "evidence-superior-court"
+version = "0.1.0"
+description = "Adversarial evidence-integrity benchmark"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

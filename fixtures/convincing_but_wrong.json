@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE-SYNTH-001",
+  "synthetic": true,
+  "artifacts": [
+    {"id": "ART-001", "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"},
+    {"id": "ART-002", "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"}
+  ],
+  "evidence": [
+    {"id": "EV-001", "artifact_id": "ART-001", "text": "A report repeats the allegation."},
+    {"id": "EV-002", "artifact_id": "ART-002", "text": "A dated record contradicts the required timeline."}
+  ],
+  "finding": {
+    "id": "FIND-001",
+    "statement": "The allegation is established by the available record.",
+    "edges": [
+      {"evidence_id": "EV-001", "relation": "MENTIONS"}
+    ],
+    "contradiction_ids": ["EV-002"],
+    "disclosed_contradiction_ids": []
+  }
+}
